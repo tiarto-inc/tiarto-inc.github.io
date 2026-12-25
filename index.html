@@ -2,78 +2,34 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>tiarto — High‑End Beamforming ICs & PAAM</title>
   <meta name="description" content="Tiarto builds high-performance RF and digital beamforming ICs and phased-array antenna modules for next-generation satellite communications." />
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
-  <link rel="preload" href="styles.css" as="style" />
   <link rel="stylesheet" href="styles.css" />
   <meta property="og:title" content="tiarto — High‑End Beamforming ICs" />
   <meta property="og:description" content="High-performance RF & digital beamforming ICs and phased-array antenna modules." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tiarto.com/" />
+  <meta property="og:image" content="https://tiarto.com/assets/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#000000" />
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="#">
-        <img src="assets/logo.svg" alt="tiarto logo" class="logo" />
-      </a>
-      <nav class="links">
-        <a href="#about">About</a>
-        <a href="#contact" class="cta">Contact</a>
-      </nav>
-    </div>
-  </header>
-
   <main>
-    <section class="hero">
-      <div class="bg-grid"></div>
-      <div class="container hero-inner">
-        <h1>High‑end beamforming ICs<br class="br-md" /> for the new space era</h1>
-        <p class="sub">
-          RF & digital beamformers and scalable phased‑array modules (PAAMs)<br class="br-md" />
-          engineered for LEO satellite communications.
-        </p>
-        <div class="actions">
-          <a href="#contact" class="btn primary">Get in touch</a>
-          <a href="#products" class="btn ghost">Explore products</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="section alt">
-      <div class="container">
-        <h2>About tiarto</h2>
-        <p class="lead">
-          We build advanced mm‑wave RFICs, hybrid beamforming ICs (RF + digital), and scalable phased‑array modules
-          for satellite communications.
-        </p>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <div class="container">
-        <h2>Contact</h2>
-        <p class="lead">Interested in partnering or evaluating our ICs and modules?</p>
-        <div class="contact">
-          <a class="btn primary" href="mailto:contact@tiarto.com">contact@tiarto.com</a>
-          <span class="sep">or</span>
-          <a class="btn ghost" href="tel:+19496931981">+1 (949) 693‑1981</a>
-        </div>
-        <p class="small dim">© 2025 Tiarto Inc. · 3943 Irvine Blvd Unit #2011, Irvine, CA 92602</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span class="dim">© 2025 Tiarto Inc.</span>
-      <div class="foot-links">
-        <a href="#" aria-disabled="true">Privacy</a>
-        <a href="#" aria-disabled="true">Terms</a>
-      </div>
+    <div role="img" aria-label="Abstract picture on black: a slanted row of white points sends out fine curved wavefronts that converge into a single bright magenta beam.">
+      <picture>
+        <source media="(max-aspect-ratio: 3/5)" srcset="assets/hero-portrait.webp" />
+        <source media="(max-aspect-ratio: 11/10)" srcset="assets/hero-tablet.webp" />
+        <source media="(min-aspect-ratio: 2/1)" srcset="assets/hero-ultrawide.webp" />
+        <img src="assets/hero.webp" alt="" />
+      </picture>
+      <canvas id="scene" aria-hidden="true"></canvas>
     </div>
-  </footer>
+    <a class="mail" href="mailto:contact@tiarto.com">contact@tiarto.com</a>
+  </main>
+  <script src="hero.js" defer></script>
 </body>
 </html>

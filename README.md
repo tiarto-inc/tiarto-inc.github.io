@@ -1,10 +1,27 @@
-# tiarto landing (GitHub Pages)
-This is a simple, fast, static landing page for **tiarto.com** with a black + magenta, high-end hardware vibe.
+# tiarto.com (GitHub Pages)
+Temporary home page: one full-screen abstract picture (black + magenta) and the contact address. No build step, no dependencies.
+
+## Files
+- `index.html`: page, meta tags, contact link
+- `styles.css`: full-screen layout and the link
+- `hero.js`: the live picture (WebGL2), an interference field of phased sources focused into one beam
+- `assets/hero*.webp`: the same picture as still images, shown without JavaScript or WebGL2 (one per screen shape)
+- `assets/og.jpg`: link preview image, 1200x630
+- `assets/favicon.svg`
+- `assets/logo.svg`: not used by this page, kept for the full site
+
+The previous landing page is in the git history.
+
+## Change the picture
+- Composition per screen shape: the `LAYOUT` table in `hero.js`
+- If the picture changes, make new `assets/hero*.webp` and `assets/og.jpg` from screenshots of the page without the link
+- Contact address: `index.html`
+
+## Preview
+`python3 -m http.server 8000`, then open http://localhost:8000
 
 ## Deploy
-1) Create a GitHub repo named `tiarto.github.io`
-2) Upload the contents of this folder to the root of that repo
-3) In GitHub → **Settings → Pages → Deploy from branch (main/root)**
+GitHub Pages serves the root of `main`, so a merge to `main` is live at once. See `CONTRIBUTING.md`.
 
 ## Custom domain (Namecheap)
 Add these DNS records in Namecheap → **Advanced DNS**:
@@ -15,8 +32,3 @@ Add these DNS records in Namecheap → **Advanced DNS**:
 - CNAME www tiarto.github.io
 
 Then set **Custom Domain** in GitHub Pages to `tiarto.com` and enforce HTTPS.
-
-## Customize
-- Replace `assets/logo.svg` with your official logo (transparent background)
-- Update text in `index.html` to reflect latest products/sections
-- Edit colors in `styles.css` (`--accent` for magenta, etc.)
